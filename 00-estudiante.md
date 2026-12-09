@@ -1,6 +1,6 @@
-# Datos del estudiante
+# Datos del estudiante 
 
-- **Apellido y nombre:**
+- **Apellido y nombre:**nacimiento abril
 - **Carrera:** Tecnicatura Superior en Preceptoría
-- **Cohorte / turno:**
-- **Fecha:**
+- **Cohorte / turno:**mañana
+- **Fecha:**09_12
